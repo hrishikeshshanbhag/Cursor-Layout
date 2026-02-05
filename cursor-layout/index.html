@@ -7,22 +7,35 @@
     <link rel="stylesheet" href="styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="shortcut icon"
+      href="./cursor-assets/cursoricon.jpeg"
+      type="image/x-icon"
+    />
     <style>
       @import url("https://fonts.googleapis.com/css2?family=Special+Gothic:wght@400..700&display=swap");
     </style>
   </head>
   <body>
-    <header>
-      <div>
-        <img src="" alt="" />
+    <header class="sticky-header">
+      <div class="cursor">
+        <img
+          id="cursor-img"
+          src="./cursor-assets/cursoricon.jpeg"
+          alt="cursor-icon"
+        />
         <!-- cursor icon -->
-        <a href="#">CURSOR</a>
+        <img
+          id="cursor-tagline"
+          src="./cursor-assets/cursor_Logo_1.png"
+          alt="cursor tagline"
+        />
       </div>
       <nav>
-        <a class="info" href="">Features</a>
-        <a class="info" href="">Enterprice</a>
-        <a class="info" href="">Pricing</a>
-        <a class="info" href="">Resources</a>
+        <a class="info" href="#">Features</a>
+        <a class="info" href="#">Enterprice</a>
+        <a class="info" href="#">Pricing</a>
+        <a class="info" href="#">Resources</a>
       </nav>
       <div class="btn-box">
         <button class="primary-btn signin">Sign in</button>
@@ -36,21 +49,61 @@
           way to code with AI.
         </h2>
         <button class="primary-btn">Download for Windows &#10515;</button>
-        <div class="hero-img">img here</div>
+        <div class="hero-img"></div>
       </section>
       <section class="trusted-by">
         <p class="info">
           Trusted every day by millions of professional developers.
         </p>
         <div class="tb-card-box">
-          <div class="tb-card"></div>
-          <div class="tb-card"></div>
-          <div class="tb-card"></div>
-          <div class="tb-card"></div>
-          <div class="tb-card"></div>
-          <div class="tb-card"></div>
-          <div class="tb-card"></div>
-          <div class="tb-card"></div>
+          <div class="tb-card">
+            <img
+              src="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/misc/asset-beae7a1f5d7eb381a872.svg"
+              alt="company-logo"
+            />
+          </div>
+          <div class="tb-card">
+            <img
+              src="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/misc/asset-53062f7690ae5b0cdbed.svg"
+              alt=""
+            />
+          </div>
+          <div class="tb-card">
+            <img
+              src="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/misc/asset-eb9e0a5931092d4db1dd.svg"
+              alt=""
+            />
+          </div>
+          <div class="tb-card">
+            <img
+              src="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/misc/asset-da55192921531e5fd2ba.svg"
+              alt="company-logo"
+            />
+          </div>
+          <div class="tb-card">
+            <img
+              src="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/misc/asset-e3678011b17782740f98.svg"
+              alt="company-logo"
+            />
+          </div>
+          <div class="tb-card">
+            <img
+              src="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/misc/asset-105275382af564c3ab7c.svg"
+              alt="company-logo"
+            />
+          </div>
+          <div class="tb-card">
+            <img
+              src="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/misc/asset-cf60827b1c3f341d19ef.svg"
+              alt="company-logo"
+            />
+          </div>
+          <div class="tb-card">
+            <img
+              src="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/misc/asset-37d2d1a1edcce15ca38c.svg"
+              alt="company-logo"
+            />
+          </div>
         </div>
       </section>
       <section class="features">
@@ -63,7 +116,7 @@
             </h3>
             <a href="#" class="orange-link">Learn About Agent &#8594;</a>
           </div>
-          <div class="card-img"></div>
+          <div class="card-img" id="card-bg1"></div>
         </div>
       </section>
       <section class="features">
@@ -76,7 +129,7 @@
             </h3>
             <a href="#" class="orange-link">Learn about Tab &#8594;</a>
           </div>
-          <div class="card-img"></div>
+          <div class="card-img" id="card-bg2"></div>
         </div>
       </section>
       <section class="features">
@@ -91,7 +144,7 @@
               >Learn about Cursor's ecosystem &#8594;</a
             >
           </div>
-          <div class="card-img"></div>
+          <div class="card-img" id="card-bg3"></div>
         </div>
       </section>
       <section class="testimonals">
@@ -105,11 +158,10 @@
             </p>
             <div class="test-card-profile">
               <img
-                src=""
+                src="./cursor-assets/avatar1.webp"
                 alt=""
                 height="35px"
                 width="35px"
-                style="background-color: orange"
               />
               <div class="test-card-info">
                 <p class="info">Diana Hu</p>
@@ -125,11 +177,10 @@
             </p>
             <div class="test-card-profile">
               <img
-                src=""
+                src="./cursor-assets/avatar2.webp"
                 alt=""
                 height="35px"
                 width="35px"
-                style="background-color: orange"
               />
               <div class="test-card-info">
                 <p class="info">Diana Hu</p>
@@ -145,11 +196,10 @@
             </p>
             <div class="test-card-profile">
               <img
-                src=""
+                src="./cursor-assets/avatar3.webp"
                 alt=""
                 height="35px"
                 width="35px"
-                style="background-color: orange"
               />
               <div class="test-card-info">
                 <p class="info">Diana Hu</p>
@@ -165,11 +215,10 @@
             </p>
             <div class="test-card-profile">
               <img
-                src=""
+                src="./cursor-assets/avatar4.webp"
                 alt=""
                 height="35px"
                 width="35px"
-                style="background-color: orange"
               />
               <div class="test-card-info">
                 <p class="info">Diana Hu</p>
@@ -185,11 +234,10 @@
             </p>
             <div class="test-card-profile">
               <img
-                src=""
+                src="./cursor-assets/avatar5.webp"
                 alt=""
                 height="35px"
                 width="35px"
-                style="background-color: orange"
               />
               <div class="test-card-info">
                 <p class="info">Diana Hu</p>
@@ -205,11 +253,10 @@
             </p>
             <div class="test-card-profile">
               <img
-                src=""
+                src="./cursor-assets/avatar6.webp"
                 alt=""
                 height="35px"
                 width="35px"
-                style="background-color: orange"
               />
               <div class="test-card-info">
                 <p class="info">Diana Hu</p>
@@ -231,9 +278,7 @@
               </p>
               <a class="orange-link" href="">Explore model &rarr;</a>
             </div>
-            <div class="stories-img">
-              <img src="" alt="" height="390px" />
-            </div>
+            <div class="stories-img" id="stories1"></div>
           </div>
           <div class="stories-card">
             <div class="stories-info">
@@ -244,9 +289,7 @@
               </p>
               <a class="orange-link" href="">Explore model &rarr;</a>
             </div>
-            <div class="stories-img">
-              <img src="" alt="" height="390px" />
-            </div>
+            <div class="stories-img" id="stories2"></div>
           </div>
           <div class="stories-card">
             <div class="stories-info">
@@ -257,9 +300,7 @@
               </p>
               <a class="orange-link" href="">Explore model &rarr;</a>
             </div>
-            <div class="stories-img">
-              <img src="" alt="" height="390px" />
-            </div>
+            <div class="stories-img" id="stories3"></div>
           </div>
         </div>
       </section>
@@ -291,7 +332,7 @@
           coding.
         </h1>
         <button class="primary-btn">Join us &rarr;</button>
-        <div class="hero-img">img here</div>
+        <div class="hero-img" id="hero2"></div>
       </section>
       <section class="final-cta">
         <h1 class="final-heading">Try Cursor now.</h1>

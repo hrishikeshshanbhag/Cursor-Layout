@@ -35,6 +35,7 @@ footer {
 .info {
   font-size: 14px;
 }
+
 /* common styling */
 .primary-btn {
   border: none;
@@ -65,7 +66,26 @@ footer {
   color: var(--light-white);
 }
 /* header */
-
+.sticky-header {
+  position: sticky;
+  z-index: 100;
+  top: 0;
+  background-color: var(--background-black-color);
+  padding-bottom: 10px;
+}
+.cursor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#cursor-img {
+  height: 25px;
+  width: 25px;
+}
+#cursor-tagline {
+  height: 12px;
+  width: 55px;
+}
 header {
   padding-top: 10px;
   display: flex;
@@ -105,6 +125,7 @@ nav {
   width: 100%;
   margin-top: var(--small-gap);
   background-color: black;
+  background-image: url("./cursor-assets//cur-bg1.png");
 }
 .hero {
   margin-bottom: var(--small-gap);
@@ -119,12 +140,18 @@ nav {
   gap: 9px;
   grid-template-columns: repeat(8, 1fr);
 }
+
 .tb-card {
   height: 100px;
   border-radius: var(--border-radii);
   background-color: var(--light-black);
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-
+.tb-card img {
+  height: 35px;
+}
 /* feature section */
 .feature-card {
   padding-left: 17px;
@@ -148,6 +175,18 @@ nav {
 .card-img {
   border-radius: var(--border-radii);
   background-color: rgb(167, 136, 167);
+  margin-top: 17px;
+  margin-bottom: 17px;
+  margin-right: 17px;
+}
+#card-bg1 {
+  background-image: url("./cursor-assets/cur-bg-card1.png");
+}
+#card-bg2 {
+  background-image: url("./cursor-assets/cur-bg-card2.png");
+}
+#card-bg3 {
+  background-image: url("./cursor-assets/cur-bg-card3.png");
 }
 .feature-reverse {
   grid-template-columns: 2fr 1fr;
@@ -179,6 +218,9 @@ nav {
   display: flex;
   gap: 8px;
 }
+.test-card-profile img {
+  border-radius: var(--border-radii);
+}
 /* stories */
 .stories h2 {
   margin-top: var(--side-gap);
@@ -205,6 +247,16 @@ nav {
   height: 370px;
   background-color: purple;
   border-radius: var(--border-radii);
+  background-size: contain;
+}
+#stories1 {
+  background-image: url("./cursor-assets//storycard1.png");
+}
+#stories2 {
+  background-image: url("./cursor-assets//storycard2.png");
+}
+#stories3 {
+  background-image: url("./cursor-assets//storycard3.png");
 }
 .stories {
   margin-bottom: var(--side-gap);
@@ -238,6 +290,9 @@ nav {
 }
 .about .hero-img {
   margin-bottom: var(--large-gap);
+}
+#hero2 {
+  background-image: url("./cursor-assets/cur-bg-2.webp");
 }
 /* final cta */
 .final-cta {
