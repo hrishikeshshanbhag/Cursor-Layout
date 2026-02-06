@@ -4,7 +4,8 @@ Created a Cursor website structure using html and added styling using css. It he
 
 A responsive page built using HTML and CSS. This project demonstrates clean layout design and modern styling techniques.
 
-<br>📁 Project Structure</br>
+<b>📁 Project Structure</b>
+
 project-folder/
 │
 <br>
@@ -24,20 +25,63 @@ HTML5
 
 CSS3
 
-<br>📦 Setup Instructions </br>
+<b>📦 Setup Instructions </b>
 
 Clone the repository
 
 git clone https://github.com/hrishikeshshanbhag/Cursor-Layout
-or 
-Download the zip file and extract the file
 
+or 
+
+Download the zip file and extract the file
 
 Open the project folder
 
 Double click index.html
+
 OR
+
 Open with Live Server (VS Code recommended)
+
+<b>Section Created </b>
+
+1.Top Navigation Bar
+
+2.Hero Section
+
+3.Logos
+
+4.Feature section
+
+5.Feature Card 
+
+6.Testimonials
+
+7.Use cases
+
+8.Changelog
+
+9.About
+
+10.Final CTA
+
+11.Footer
+
+
+<b>Color used</b>
+
+1.dark-background -> #14120b
+
+2.medium-dark-background-> #1b1913
+
+3.light-text-color -> #edecec
+
+4.medium-orange -> rgb(245, 78, 0);
+
+
+<b>Font used</b>
+
+Special Gothic -> @import url("https://fonts.googleapis.com/css2?family=Special+Gothic:wght@400..700&display=swap");
 
 📷 Screenshots
 <img width="1920" height="1080" alt="Screenshot (46)" src="https://github.com/user-attachments/assets/dab2d195-53fd-48bd-a753-4a2d8330fca8" />
@@ -53,7 +97,7 @@ Open with Live Server (VS Code recommended)
 <img width="1920" height="1080" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/08029506-6145-4742-a86a-80fe3a3d45d1" />
 <img width="1920" height="1080" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/6d6c7a10-3295-4e60-8a06-80783d7db455" />
 
-<br>🎯 Learning Objectivesm</br>
+<b>🎯 Learning Objectivesm</b>
 
 Understanding basic HTML structure
 
@@ -63,7 +107,7 @@ Organizing project files properly
 
 Practicing layout and styling
 
-<br>📌 Future Improvements </br>
+<b>📌 Future Improvements </b>
 
 Add JavaScript functionality
 
@@ -71,6 +115,8 @@ Improve animations
 
 Make it fully responsive for all devices
 
-<br>👨‍💻 Author</br>
+<b>👨‍💻 Author</b>
+
 Hrishikesh Shanbhag
+
 GitHub: https://github.com/hrishikeshshanbhag
